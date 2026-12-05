@@ -45,3 +45,5 @@
 </table>
 
 <sub><i>Reversi, Mini Exchange, the visualizer and the weather app were built with AI assistance.</i></sub>
+
+<p align="center">✦ &nbsp;<i>Deserve and Desire</i>&nbsp; ✦</p>
