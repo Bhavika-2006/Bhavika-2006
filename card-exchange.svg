@@ -1,0 +1,23 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 400' width='280' height='400' role='img' aria-label='Mini Exchange'>
+<style>.a{animation:a 3s ease-in-out infinite}@keyframes a{50%{opacity:.3}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<linearGradient id='b' x1='0' y1='0' x2='0' y2='1'>
+<stop offset='0' stop-color='#2a2466'/>
+<stop offset='1' stop-color='#0d0a1d'/>
+</linearGradient>
+</defs>
+<rect width='280' height='400' rx='14' fill='url(#b)'/>
+<rect x='100' y='44' width='150' height='18' rx='4' fill='#c2679d' fill-opacity='.75'/>
+<rect x='154' y='68' width='96' height='18' rx='4' fill='#c2679d' fill-opacity='.75'/>
+<rect x='198' y='92' width='52' height='18' rx='4' fill='#c2679d' fill-opacity='.75'/>
+<rect x='182' y='136' width='68' height='18' rx='4' fill='#7b4fb0'/>
+<rect x='132' y='160' width='118' height='18' rx='4' fill='#7b4fb0'/>
+<rect x='74' y='184' width='176' height='18' rx='4' fill='#7b4fb0'/>
+<path d='M26 232L58 214L84 224L116 186L142 200L176 158L204 172L252 120' fill='none' stroke='#ffd166' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/>
+<circle class='a' cx='252' cy='120' r='8' fill='#ffd166'/>
+<g font-family='Helvetica Neue, Helvetica, Arial, sans-serif'>
+<text x='22' y='316' font-size='27' font-weight='800' fill='#fff'>Mini</text>
+<text x='22' y='346' font-size='27' font-weight='800' fill='#fff'>Exchange</text>
+<text x='22' y='374' font-size='11' font-weight='700' letter-spacing='2.5' fill='#e7b6ee'>MATCHING ENGINE</text>
+</g>
+</svg>
