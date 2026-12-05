@@ -1,47 +1,35 @@
 <p align="center">
-  <img src="hero.svg" alt="Bhavika, computer engineering. Learn, unlearn, relearn." width="100%">
+  <img src="billboard.svg" alt="Bhavika Mithrani, computer engineering. Learn, unlearn, relearn." width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OPEN_TO-SUMMER_2027_SOFTWARE_ENGINEERING_INTERNSHIPS-2B1A2F?style=flat-square&labelColor=B76E8A" alt="Open to Summer 2027 software engineering internships">
+  <img src="https://img.shields.io/badge/OPEN_TO-SUMMER_2027_SOFTWARE_ENGINEERING_INTERNSHIPS-3B1553?style=flat-square&labelColor=D680D0" alt="Open to Summer 2027 software engineering internships">
 </p>
 
-<p align="center">
-  I'm <b>Bhavika Mithrani</b>, a computer engineering student exploring algorithms, web development and AI tools.
-</p>
+## Featured projects
 
-<br>
-
-<h3 align="center">S E L E C T E D &nbsp;&nbsp; W O R K</h3>
-
-<table align="center">
+<table>
   <tr>
     <td align="center" width="33%">
-      <a href="https://github.com/Bhavika-2006/codeguardwebpage"><b><i>CodeGuard</i></b></a>
-      <br><br>
-      <sub>An AI code review concept,<br>built by a team of four<br>at LA Hacks 2026</sub>
-      <br><br>
-      <sub><code>AI tooling</code> <code>Web</code></sub>
+      <a href="https://github.com/Bhavika-2006/codeguardwebpage"><img src="card-codeguard.svg" alt="CodeGuard" width="100%"></a><br>
+      <sub>AI code review concept,<br>built by a team of four</sub><br>
+      <sub><a href="https://github.com/Bhavika-2006/codeguardwebpage"><b>View code</b></a></sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/Bhavika-2006/pathfinding-visualizer"><b><i>Pathfinding Visualizer</i></b></a>
-      <br><br>
-      <sub>BFS, Dijkstra and A*<br>with a hand-written min-heap<br>and automated tests</sub>
-      <br><br>
-      <sub><code>Algorithms</code> <code>Testing</code></sub>
+      <a href="https://github.com/Bhavika-2006/pathfinding-visualizer"><img src="card-pathfinder.svg" alt="Pathfinding Visualizer" width="100%"></a><br>
+      <sub>Watch three algorithms<br>search a grid</sub><br>
+      <sub><a href="https://bhavika-2006.github.io/pathfinding-visualizer/"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Bhavika-2006/pathfinding-visualizer">Code</a></sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://github.com/Bhavika-2006/weather-app"><b><i>Weather in Your City</i></b></a>
-      <br><br>
-      <sub>Live forecasts from a public API,<br>with error handling<br>and automated tests</sub>
-      <br><br>
-      <sub><code>APIs</code> <code>Web</code></sub>
+      <a href="https://github.com/Bhavika-2006/weather-app"><img src="card-weather.svg" alt="Weather in Your City" width="100%"></a><br>
+      <sub>Current weather and a<br>five-day forecast</sub><br>
+      <sub><a href="https://bhavika-2006.github.io/weather-app/"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/Bhavika-2006/weather-app">Code</a></sub>
     </td>
   </tr>
 </table>
 
-<br>
+## Toolbox
 
-<p align="center"><sub>HTML &nbsp;·&nbsp; CSS &nbsp;·&nbsp; JAVASCRIPT &nbsp;·&nbsp; GIT</sub></p>
+`HTML` `CSS` `JavaScript` `Git`
 
-<p align="center"><sub><i>The visualizer and weather app were built with AI assistance.</i></sub></p>
+<sub><i>The visualizer and weather app were built with AI assistance.</i></sub>

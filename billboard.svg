@@ -1,0 +1,41 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 380' width='900' height='380' role='img' aria-label='Bhavika Mithrani, computer engineering. Learn, unlearn, relearn.'>
+<style>.k{animation:t 3.5s ease-in-out infinite}@keyframes t{50%{opacity:.15}}.p{transform-origin:700px 190px;animation:b 6s ease-in-out infinite}@keyframes b{50%{transform:scale(1.12)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<linearGradient id='b' x1='0' y1='0' x2='1' y2='1'>
+<stop offset='0' stop-color='#0b0814'/>
+<stop offset='1' stop-color='#3b1553'/>
+</linearGradient>
+<radialGradient id='g'>
+<stop offset='0' stop-color='#ffd6ff'/>
+<stop offset='.35' stop-color='#d680d0' stop-opacity='.75'/>
+<stop offset='1' stop-color='#7b2fbe' stop-opacity='0'/>
+</radialGradient>
+</defs>
+<rect width='900' height='380' rx='14' fill='url(#b)'/>
+<circle class='p' cx='700' cy='190' r='120' fill='url(#g)'/>
+<ellipse cx='700' cy='190' rx='90' ry='38' fill='none' stroke='#d680d0' stroke-opacity='0.8' transform='rotate(-18 700 190)'/>
+<ellipse cx='700' cy='190' rx='140' ry='59' fill='none' stroke='#d680d0' stroke-opacity='0.45' transform='rotate(-18 700 190)'/>
+<ellipse cx='700' cy='190' rx='195' ry='82' fill='none' stroke='#d680d0' stroke-opacity='0.25' transform='rotate(-18 700 190)'/>
+<circle class='k' cx='520' cy='58' r='1.8' fill='#f3d9ff' style='animation-delay:-0s'/>
+<circle class='k' cx='596' cy='132' r='1.2' fill='#f3d9ff' style='animation-delay:-1s'/>
+<circle class='k' cx='842' cy='72' r='2' fill='#f3d9ff' style='animation-delay:-2s'/>
+<circle class='k' cx='806' cy='290' r='1.4' fill='#f3d9ff' style='animation-delay:-0.5s'/>
+<circle class='k' cx='566' cy='300' r='1.6' fill='#f3d9ff' style='animation-delay:-1.7s'/>
+<circle class='k' cx='880' cy='190' r='1.2' fill='#f3d9ff' style='animation-delay:-2.4s'/>
+<circle class='k' cx='640' cy='40' r='1' fill='#f3d9ff' style='animation-delay:-1.2s'/>
+<circle class='k' cx='470' cy='214' r='1' fill='#f3d9ff' style='animation-delay:-2.8s'/>
+<circle class='k' cx='760' cy='352' r='1.8' fill='#f3d9ff' style='animation-delay:-0.9s'/>
+<path d='M700 148Q704 186 742 190Q704 194 700 232Q696 194 658 190Q696 186 700 148Z' fill='#ffffff'/>
+<g font-family='Helvetica Neue, Helvetica, Arial, sans-serif'>
+<text x='52' y='98' font-size='12' font-weight='700' letter-spacing='5' fill='#d680d0'>COMPUTER ENGINEERING</text>
+<text x='48' y='168' font-size='62' font-weight='800' letter-spacing='-1.5' fill='#fff'>Bhavika</text>
+<text x='48' y='232' font-size='62' font-weight='800' letter-spacing='-1.5' fill='#fff'>Mithrani</text>
+<text x='52' y='276' font-size='19' fill='#f0cdf5'>Learn  ·  Unlearn  ·  Relearn</text>
+<rect x='52' y='306' width='104' height='30' rx='15' fill='#ffffff' fill-opacity='.09' stroke='#ffffff' stroke-opacity='.22'/>
+<text x='104.0' y='326' text-anchor='middle' font-size='12' font-weight='700' fill='#fff'>Algorithms</text>
+<rect x='166' y='306' width='64' height='30' rx='15' fill='#ffffff' fill-opacity='.09' stroke='#ffffff' stroke-opacity='.22'/>
+<text x='198.0' y='326' text-anchor='middle' font-size='12' font-weight='700' fill='#fff'>Web</text>
+<rect x='240' y='306' width='96' height='30' rx='15' fill='#ffffff' fill-opacity='.09' stroke='#ffffff' stroke-opacity='.22'/>
+<text x='288.0' y='326' text-anchor='middle' font-size='12' font-weight='700' fill='#fff'>AI tooling</text>
+</g>
+</svg>
