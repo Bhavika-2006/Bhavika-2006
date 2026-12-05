@@ -1,10 +1,47 @@
+<p align="center">
+  <img src="hero.svg" alt="Bhavika, computer engineering. Learn, unlearn, relearn." width="100%">
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/OPEN_TO-SUMMER_2027_SOFTWARE_ENGINEERING_INTERNSHIPS-2B1A2F?style=flat-square&labelColor=B76E8A" alt="Open to Summer 2027 software engineering internships">
+</p>
 
-<Hi there! I’m @Bhavika-2006 and I am here to learn, explore and create. So, let's dive into this journey and have fun.>
+<p align="center">
+  I'm <b>Bhavika Mithrani</b>, a computer engineering student exploring algorithms, web development and AI tools.
+</p>
+
 <br>
-< Watch this space >
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://scontent.fdel1-7.fna.fbcdn.net/v/t39.30808-6/300767116_368788818786325_6140599047834585010_n.png?_nc_cat=103&ccb=1-7&_nc_sid=52f669&_nc_ohc=yGrOOcYUGHkAX_he91x&_nc_ht=scontent.fdel1-7.fna&oh=00_AfB9HrM_d3DEZTLlmRkIvKaS78vQr-UM-v_S8b3hOy9npw&oe=6510C373">
-  <source media="(prefers-color-scheme: light)" srcset="https://scontent.fdel1-7.fna.fbcdn.net/v/t39.30808-6/300767116_368788818786325_6140599047834585010_n.png?_nc_cat=103&ccb=1-7&_nc_sid=52f669&_nc_ohc=yGrOOcYUGHkAX_he91x&_nc_ht=scontent.fdel1-7.fna&oh=00_AfB9HrM_d3DEZTLlmRkIvKaS78vQr-UM-v_S8b3hOy9npw&oe=6510C373">
-  <img alt="Shows the motto of my life and to create this github account." src="https://scontent.fdel1-7.fna.fbcdn.net/v/t39.30808-6/300767116_368788818786325_6140599047834585010_n.png?_nc_cat=103&ccb=1-7&_nc_sid=52f669&_nc_ohc=yGrOOcYUGHkAX_he91x&_nc_ht=scontent.fdel1-7.fna&oh=00_AfB9HrM_d3DEZTLlmRkIvKaS78vQr-UM-v_S8b3hOy9npw&oe=6510C373">
-</picture>
+
+<h3 align="center">S E L E C T E D &nbsp;&nbsp; W O R K</h3>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://github.com/Bhavika-2006/codeguardwebpage"><b><i>CodeGuard</i></b></a>
+      <br><br>
+      <sub>An AI code review concept,<br>built by a team of four<br>at LA Hacks 2026</sub>
+      <br><br>
+      <sub><code>AI tooling</code> <code>Web</code></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Bhavika-2006/pathfinding-visualizer"><b><i>Pathfinding Visualizer</i></b></a>
+      <br><br>
+      <sub>BFS, Dijkstra and A*<br>with a hand-written min-heap<br>and automated tests</sub>
+      <br><br>
+      <sub><code>Algorithms</code> <code>Testing</code></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Bhavika-2006/weather-app"><b><i>Weather in Your City</i></b></a>
+      <br><br>
+      <sub>Live forecasts from a public API,<br>with error handling<br>and automated tests</sub>
+      <br><br>
+      <sub><code>APIs</code> <code>Web</code></sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<p align="center"><sub>HTML &nbsp;·&nbsp; CSS &nbsp;·&nbsp; JAVASCRIPT &nbsp;·&nbsp; GIT</sub></p>
+
+<p align="center"><sub><i>The visualizer and weather app were built with AI assistance.</i></sub></p>
