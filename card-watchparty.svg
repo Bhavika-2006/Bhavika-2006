@@ -1,0 +1,20 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 280 400' width='280' height='400' role='img' aria-label='Watch Party Sync'>
+<style>.a{animation:a 3s ease-in-out infinite}@keyframes a{50%{opacity:.3}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<linearGradient id='b' x1='0' y1='0' x2='0' y2='1'>
+<stop offset='0' stop-color='#7a2650'/>
+<stop offset='1' stop-color='#140a1c'/>
+</linearGradient>
+</defs>
+<rect width='280' height='400' rx='14' fill='url(#b)'/>
+<rect x='50' y='30' width='180' height='108' rx='10' fill='#fff' fill-opacity='.10' stroke='#d680d0' stroke-opacity='.7' stroke-width='1.5'/><path d='M127.148 60.64L158.36 79.0L127.148 97.36Z' fill='#fff3fd'/><rect x='62' y='122' width='156' height='5' rx='2.5' fill='#fff' fill-opacity='.2'/><rect x='62' y='122' width='93.6' height='5' rx='2.5' fill='#ffd166'/>
+<path d='M140 138V158M140 158H81V176M140 158H199V176' fill='none' stroke='#d680d0' stroke-width='2.5' stroke-dasharray='5 5'/>
+<rect x='30' y='176' width='102' height='76' rx='10' fill='#fff' fill-opacity='.07' stroke='#d680d0' stroke-opacity='.7' stroke-width='1.5'/><path d='M71.956 196.07999999999998L93.92 209.0L71.956 221.92000000000002Z' fill='#fff3fd'/><rect x='42' y='236' width='78' height='5' rx='2.5' fill='#fff' fill-opacity='.2'/><rect x='42' y='236' width='46.8' height='5' rx='2.5' fill='#ffd166'/>
+<rect x='148' y='176' width='102' height='76' rx='10' fill='#fff' fill-opacity='.07' stroke='#d680d0' stroke-opacity='.7' stroke-width='1.5'/><path d='M189.956 196.07999999999998L211.92000000000002 209.0L189.956 221.92000000000002Z' fill='#fff3fd'/><rect x='160' y='236' width='78' height='5' rx='2.5' fill='#fff' fill-opacity='.2'/><rect x='160' y='236' width='46.8' height='5' rx='2.5' fill='#ffd166'/>
+<circle class='a' cx='140' cy='158' r='7' fill='#ffd166'/>
+<g font-family='Helvetica Neue, Helvetica, Arial, sans-serif'>
+<text x='22' y='316' font-size='27' font-weight='800' fill='#fff'>Watch Party</text>
+<text x='22' y='346' font-size='27' font-weight='800' fill='#fff'>Sync</text>
+<text x='22' y='374' font-size='11' font-weight='700' letter-spacing='2.5' fill='#e7b6ee'>REAL-TIME SYNC</text>
+</g>
+</svg>
